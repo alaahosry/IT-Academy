@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="styles/Register.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT Academy | Register</title>
+  </head>
+
+  <body>
+    <header id="head">
+      <h1>It Academy | Register Page</h1>
+
+      <nav>
+        <a href="Courses.html">Courses</a>
+        <a href="About.html">About us</a>
+        <a href="Media.html">Media</a>
+        <a href="Register.html" class="register">Register now</a>
+        <a href="index.html">Home</a>
+      </nav>
+    </header>
+
+    <main>
+      <h3>To enroll please fill the folowing fields</h3>
+
+      <section class="sec1">
+        <form method="post">
+          <label for="FN">Full Name : </label>
+          <input type="text" required name="fullName" id="FN" />
+
+          <label for="mail">Email : </label>
+          <input type="email" required name="mail" id="mail" />
+
+          <label for="pass">Password : </label>
+          <input
+            type="password"
+            required
+            placeholder="make strong password"
+            name="pass"
+            id="pass"
+          />
+
+          <label for="date"> Date of birth : </label>
+          <input type="date" required name="date" id="date" />
+
+          <div class="form-group">
+            <label class="group-title">Gender : </label>
+            <input type="radio" name="gender" value="male" id="m" />
+            <label for="m">Male</label>
+
+            <input type="radio" name="gender" value="female" id="f" />
+            <label for="f">Female</label>
+          </div>
+
+          <div class="form-group">
+            <label class="group-title">Courses : </label>
+            <input type="checkbox" name="course1" value="C++" id="c++" />
+            <label for="c++">C++</label>
+
+            <input type="checkbox" name="course2" value="C#" id="c#" />
+            <label for="c#">C#</label>
+
+            <input type="checkbox" name="course3" value="Python" id="python" />
+            <label for="python">Python</label>
+
+            <input type="checkbox" name="course4" value="java" id="java" />
+            <label for="java">Java</label>
+
+            <input type="checkbox" name="course5" value="html" id="html" />
+            <label for="html">HTML</label>
+
+            <input type="checkbox" name="course6" value="ds" id="ds" />
+            <label for="ds">Data Structures</label>
+          </div>
+
+          <div class="form-group">
+            <label for="level">Programming level</label>
+            <select name="level" id="level" required>
+              <option value="Beginner" selected>Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="file">Your ID : </label>
+            <input type="file" id="file" name="studentID" />
+          </div>
+
+          <div class="form-group">
+            <label for="url">URL : </label>
+            <input type="url" id="url" />
+          </div>
+
+          <input type="submit" value="send" />
+          <input type="reset" value="reset" />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 IT Academy. All rights reserved.</p>
+      <a href="#head" title="Go to the top of page ">Back to top</a>
+    </footer>
+  </body>
+</html>
